@@ -1,32 +1,75 @@
 {
   "version": "2.0",
-  "dataset_id": "on008809",
-  "source": "openneuro",
-  "source_id": "ds008809",
+  "pipeline_stage": "validated",
   "title": "ChineseInnerSpeech_HI",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "EEG study team": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008809.v1.0.1",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008809",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008809",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
       "funder_name": "Masked for double-blind review"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "ChineseInnerSpeech-HI is a BIDS-formatted EEG dataset of Chinese inner speech elicited by visual and auditory word and phrase stimuli. It includes 13 participants, each recorded in an audio session and a visual session. Each session has five word runs and one phrase run, recorded as continuous 63-channel BrainVision EEG at 1000 Hz. The dataset supports decoding of inner-speech word classes and phrase composition analyses.",
+  "methods_description": "Continuous EEG was recorded with Brain Products equipment using 63 EEG channels at a 1000 Hz sampling rate and 50 Hz power-line frequency. Each participant completed an audio session and a visual session. Each session contained 5 word-experiment runs (20 word classes) and 1 phrase-experiment run. Electrode positions are provided in CapTrak space.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "inner speech"
+    },
+    {
+      "term": "Chinese"
+    },
+    {
+      "term": "auditory stimulation"
+    },
+    {
+      "term": "visual stimulation"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "speech decoding"
+    }
+  ],
+  "source_hash": "13751ddb96b27ee04cde3a90a46f5682eff1dd2f453c5008a970fc2cdcc6162f"
 }
