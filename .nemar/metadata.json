@@ -1,0 +1,32 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008809",
+  "source": "openneuro",
+  "source_id": "ds008809",
+  "title": "ChineseInnerSpeech_HI",
+  "authors": {
+    "EEG study team": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008809.v1.0.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.7.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Masked for double-blind review"
+    }
+  ]
+}
