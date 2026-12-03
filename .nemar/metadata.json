@@ -2,11 +2,33 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ChineseInnerSpeech_HI",
+  "description": "A Chinese inner-speech EEG dataset recorded from 13 participants in two sessions, one with auditory and one with visual presentation of words and phrases. Each session has five word-experiment runs (20 word classes) and one phrase run. Data are continuous 63-channel BrainVision EEG sampled at 1000 Hz and organized in BIDS, with accompanying code for preprocessing and decoding.",
+  "methods_description": "Continuous EEG was recorded with Brain Products equipment using 63 channels at a 1000 Hz sampling rate and 50 Hz power-line frequency. Each participant completed an audio session and a visual session. Each session had five word runs (acq-word, runs 01-05) and one phrase run (acq-phrase, run 06). Electrode positions are given in the CapTrak coordinate space.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "EEG study team": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "inner speech"
+    },
+    {
+      "term": "Chinese"
+    },
+    {
+      "term": "auditory"
+    },
+    {
+      "term": "visual"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008809.v1.0.1",
@@ -30,12 +52,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "26.93 GB (463 files)"
   ],
   "formats": [
     ".eeg",
@@ -44,32 +66,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "ChineseInnerSpeech-HI is a BIDS-formatted EEG dataset of Chinese inner speech elicited by visual and auditory word and phrase stimuli. It includes 13 participants, each recorded in an audio session and a visual session. Each session has five word runs and one phrase run, recorded as continuous 63-channel BrainVision EEG at 1000 Hz. The dataset supports decoding of inner-speech word classes and phrase composition analyses.",
-  "methods_description": "Continuous EEG was recorded with Brain Products equipment using 63 EEG channels at a 1000 Hz sampling rate and 50 Hz power-line frequency. Each participant completed an audio session and a visual session. Each session contained 5 word-experiment runs (20 word classes) and 1 phrase-experiment run. Electrode positions are provided in CapTrak space.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "inner speech"
-    },
-    {
-      "term": "Chinese"
-    },
-    {
-      "term": "auditory stimulation"
-    },
-    {
-      "term": "visual stimulation"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "speech decoding"
-    }
-  ],
-  "source_hash": "13751ddb96b27ee04cde3a90a46f5682eff1dd2f453c5008a970fc2cdcc6162f"
+  "source_hash": "8231a426485ab503c17930a2b87a290514eae431c7da82160e19e5f38ad05ae0"
 }
