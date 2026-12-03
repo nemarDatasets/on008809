@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008809-blue)](https://doi.org/10.82901/nemar.on008809)
+
 # ChineseInnerSpeech-HI: Dataset Description
 
 ## 1. Dataset Overview
